@@ -1,0 +1,21 @@
+# Build files
+build/
+.gradle/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ВАЖНО: reports НЕ игнорируем (нужен для ДЗ!)
+# reports/  ← НЕ добавляй эту строку!
+
+# Логи
+*.log

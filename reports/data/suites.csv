@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Проверка получения списка задач","2671","testGetAllTasks_Success","","2026-02-21","passed","2026-02-21","","com.example.todo.tests.TaskRepositoryTest","com.example.todo.tests.TaskRepositoryTest","testGetAllTasks_Success"
+"Проверка удаления задачи","9","testDeleteTask_Success","","2026-02-21","passed","2026-02-21","","com.example.todo.tests.TaskRepositoryTest","com.example.todo.tests.TaskRepositoryTest","testDeleteTask_Success"
+"Проверка добавления новой задачи","5","testInsertTask_Success","","2026-02-21","passed","2026-02-21","","com.example.todo.tests.TaskRepositoryTest","com.example.todo.tests.TaskRepositoryTest","testInsertTask_Success"

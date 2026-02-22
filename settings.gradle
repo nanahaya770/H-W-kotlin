@@ -1,0 +1,2 @@
+// settings.gradle - ПРОСТАЯ ВЕРСИЯ (без конфликтов)
+rootProject.name = 'YourProject'
